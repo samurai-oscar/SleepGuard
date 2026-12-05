@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>僅用於夜間定時偵測人臉與雙眼狀態，以在入睡時自動暫停影片並進入省電休眠，所有影像皆於本機即時處理，絕不儲存或上傳。</string>
+</dict>
+</plist>
